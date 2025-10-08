@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AGORA_APP_ID</key>
+	<string>9b6aee1707094f0ab78f2ef7a4c0097b</string>
+	<key>API_VERSION</key>
+	<string>v6</string>
+	<key>BASE_URL</key>
+	<string>https://api.bas-10.com</string>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	</array>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>bas10</string>
+			</array>
+		</dict>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.113862784627-eas3lvakdacq3qe4ovib97t82o7mvehf</string>
+			</array>
+		</dict>
+	</array>
+	<key>FirebaseAppDelegateProxyEnabled</key>
+	<false/>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>whatsapp</string>
+	</array>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>This app requires access to your calendar to help schedule and manage your consultation appointments effectively.</string>
+	<key>NSDocumentDirectoryUsageDescription</key>
+	<string>This app requires access to your documents folder to securely save consultation files, notes, and other important documents for your convenience.</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>alexandria_regular.ttf</string>
+		<string>alexandria_medium.ttf</string>
+		<string>alexandria.ttf</string>
+		<string>alexandria_extra_bold.ttf</string>
+		<string>alexandria_black.ttf</string>
+		<string>alexandria_thin.ttf</string>
+		<string>alexandria_light.ttf</string>
+		<string>alexandria_bold.ttf</string>
+		<string>alexandria_semi_bold.ttf</string>
+		<string>alexandria_extra_light.ttf</string>
+		<string>saudi_riyal.ttf</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>processing</string>
+		<string>remote-notification</string>
+	</array>
+</dict>
+</plist>

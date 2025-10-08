@@ -1,0 +1,5 @@
+APP_NAME = Bas10 Debug
+APP_ICON = AppIconDebug
+APP_VERSION = 1.0
+
+BASE_URL = https:/$()/v1.bas-10.com
